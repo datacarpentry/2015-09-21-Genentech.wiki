@@ -1,10 +1,10 @@
 ## Data Carpentry Workshop
 ### Genentech
 **September 21-22, 2015**
-<br>**Location:** 455 East Grand Ave.
+<br>**Location:** 455 East Grand Ave, South San Francisco - [room information](#logistics)
 <br>**Time:** 9:00am - 4:30pm
 
-Etherpad: 
+Etherpad: https://datacarpentry.etherpad.mozilla.org/81
 
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
@@ -84,7 +84,6 @@ Workshop materials will continue to be updated, and lessons used in the class wi
     - [R lesson](http://www.datacarpentry.org/R-ecology/)
 - SQL
     - [SQL lesson](http://www.datacarpentry.org/sql-ecology/)
-
 
 
 
