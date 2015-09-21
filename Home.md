@@ -76,14 +76,32 @@ You will also receive a post-workshop survey after the workshop so you can provi
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
 
-- Data organization in spreadsheets
-    - [Data organization in spreadsheets lessons](http://www.datacarpentry.org/spreadsheet-ecology-lesson/)
-- OpenRefine for data cleaning
-    - [OpenRefine lessons](http://www.datacarpentry.org/OpenRefine-ecology/)
-- R lessons
-    - [R lesson](http://www.datacarpentry.org/R-ecology/)
-- SQL
-    - [SQL lesson](http://www.datacarpentry.org/sql-ecology/)
+**Tidy data - data and project organization and data cleaning**
+   - [Introduction to tidy data](lessons/00-intro-to-data-tidy.html)
+
+   - [Formatting data](lessons/01-format-data.html)
+
+   - [OpenRefine for data cleaning](lessons/02-starting-with-OpenRefine.html)
+
+**Introduction to the command line**
+   - [Introduction the dataset](lessons/1-intro-to-ecoli-evo-experient.html)
+
+   - [Connecting to a remote server](lessons/03_logging_onto_server.html)
+
+   - [Introduction to the command line](lessons/04_the_filesystem.html)
+
+   - [Searching files at the command line](05_searching_files.html)
+
+   - [FastQC as an example of a command line program](06-readQC.html)
+
+   - [Writing files at the command line](07_writing_files.html)
+
+   - [Automating a workflow](08-automating_a_workflow.html)
+
+**Introduction to R for data analysis and visualization**
+    - [R lesson](http://tracykteal.github.io/R-genomics/)
+
+SQL
 
 
 
