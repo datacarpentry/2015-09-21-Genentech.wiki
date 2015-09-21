@@ -81,7 +81,7 @@ All lessons from this workshop: http://www.datacarpentry.org/2015-09-21-Genentec
 **Tidy data - data and project organization and data cleaning**
    - [Introduction to tidy data](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/00-intro-to-data-tidy.html)
 
-   - [OpenRefine for data cleaning](lessons/02-starting-with-OpenRefine.html)
+   - [OpenRefine for data cleaning](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/02-starting-with-OpenRefine.html)
 
 **Introduction to the command line**
    - [Introduction the dataset](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/1-intro-to-ecoli-evo-experient.html)
@@ -102,5 +102,4 @@ All lessons from this workshop: http://www.datacarpentry.org/2015-09-21-Genentec
    - [R lesson](http://tracykteal.github.io/R-genomics/)
 
 SQL
-
 
