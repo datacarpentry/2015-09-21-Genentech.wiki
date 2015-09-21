@@ -99,7 +99,7 @@ Workshop materials will continue to be updated, and lessons used in the class wi
    - [Automating a workflow](08-automating_a_workflow.html)
 
 **Introduction to R for data analysis and visualization**  
-    - [R lesson](http://tracykteal.github.io/R-genomics/)
+   - [R lesson](http://tracykteal.github.io/R-genomics/)
 
 SQL
 
