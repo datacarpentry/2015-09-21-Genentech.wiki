@@ -76,32 +76,31 @@ You will also receive a post-workshop survey after the workshop so you can provi
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
 
-**Tidy data - data and project organization and data cleaning**
-   - [Introduction to tidy data](lessons/00-intro-to-data-tidy.html)
+All lessons from this workshop: http://www.datacarpentry.org/2015-09-21-Genentech/lessons/
 
-   - [Formatting data](lessons/01-format-data.html)
+**Tidy data - data and project organization and data cleaning**
+   - [Introduction to tidy data](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/00-intro-to-data-tidy.html)
 
    - [OpenRefine for data cleaning](lessons/02-starting-with-OpenRefine.html)
 
 **Introduction to the command line**
-   - [Introduction the dataset](lessons/1-intro-to-ecoli-evo-experient.html)
+   - [Introduction the dataset](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/1-intro-to-ecoli-evo-experient.html)
 
-   - [Connecting to a remote server](lessons/03_logging_onto_server.html)
+   - [Connecting to a remote server](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/03_logging_onto_server.html)
 
-   - [Introduction to the command line](lessons/04_the_filesystem.html)
+   - [Introduction to the command line](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/04_the_filesystem.html)
 
-   - [Searching files at the command line](05_searching_files.html)
+   - [Searching files at the command line](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/05_searching_files.html)
 
-   - [FastQC as an example of a command line program](06-readQC.html)
+   - [FastQC as an example of a command line program](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/06-readQC.html)
 
-   - [Writing files at the command line](07_writing_files.html)
+   - [Writing files at the command line](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/07_writing_files.html)
 
-   - [Automating a workflow](08-automating_a_workflow.html)
+   - [Automating a workflow](http://www.datacarpentry.org/2015-09-21-Genentech/lessons/08-automating_a_workflow.html)
 
 **Introduction to R for data analysis and visualization**  
    - [R lesson](http://tracykteal.github.io/R-genomics/)
 
 SQL
-
 
 
