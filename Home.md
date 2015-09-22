@@ -72,6 +72,8 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
 
+[Post-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_bxCCU73gLg9c6dT)
+
 ## <a name="materials"></a>Workshop Materials 
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
@@ -102,4 +104,3 @@ All lessons from this workshop: http://www.datacarpentry.org/2015-09-21-Genentec
    - [R lesson](http://tracykteal.github.io/R-genomics/)
 
 SQL
-
