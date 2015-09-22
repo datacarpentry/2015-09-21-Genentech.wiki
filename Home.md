@@ -103,4 +103,5 @@ All lessons from this workshop: http://www.datacarpentry.org/2015-09-21-Genentec
 **Introduction to R for data analysis and visualization**  
    - [R lesson](http://tracykteal.github.io/R-genomics/)
 
-SQL
+**SQL**
+   - [SQL lesson](http://www.datacarpentry.org/sql-ecology/)
